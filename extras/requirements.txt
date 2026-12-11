@@ -1,0 +1,2 @@
+graphdatascience>=1.12
+python-dotenv
