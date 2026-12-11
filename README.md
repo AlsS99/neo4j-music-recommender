@@ -154,9 +154,9 @@ comunidade (C1 a C4), e caminhos dentro de uma comunidade, entre comunidades e v
 
 | | |
 |---|---|
-| ![Grafo da Ana](images/grafo-ana.png) | ![Recomendação colaborativa](images/recomendacao-colaborativa.png) |
-| ![Recomendação híbrida](images/recomendacao-hibrida.png) | ![PageRank](images/pagerank.png) |
-| ![Comunidades](images/comunidades.png) | ![Caminho entre comunidades](images/caminho-comunidades.png) |
+| ![Grafo da Ana](images/grafo_ana.png) | ![Recomendação colaborativa](images/recomendacao_colaborativa.png) |
+| ![Recomendação híbrida](images/recomendacao_hibrida.png) | ![PageRank](images/page_rank.png) |
+| ![Comunidades](images/comunidade_id.png) | ![Caminho entre comunidades](images/caminho_comunidades.png) |
 
 ## Troubleshooting
 Problemas comuns neste tipo de projeto e como resolver:
@@ -176,18 +176,18 @@ Problemas comuns neste tipo de projeto e como resolver:
 ## Estrutura do repositório
 ```
 neo4j-music-recommender/
-├── README.md
-├── data/                    CSVs do dataset
 ├── cypher/
+│   ├── load_inline/                  carga alternativa com dados embutidos
 │   ├── 00_constraints.cypher
 │   ├── 01_load_csv.cypher            carga via LOAD CSV (URLs raw)
-│   ├── load_inline/                  carga alternativa com dados embutidos
 │   ├── 02_recommendation_queries.cypher
 │   ├── 03_gds_aura_console.cypher    GDS passo a passo no Aura
 │   └── 04_gds_results_and_paths.cypher
-├── scripts/                 gerador de dados, gerador do Cypher inline, desenho do modelo
+├── data/                    CSVs do dataset
 ├── extras/                  alternativa em Python para o GDS
-└── images/                  modelo e prints
+├── images/                  modelo e prints
+├── scripts/                 gerador de dados, gerador do Cypher inline, desenho do modelo
+└── README.md
 ```
 
 ## Ideias para evoluir
