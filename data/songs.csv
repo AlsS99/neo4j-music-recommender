@@ -1,0 +1,181 @@
+id,title,year,artist_id,genre,duration
+1000,Memória Última,2008,100,MPB,287
+1001,Caminho Antiga,1983,103,MPB,190
+1002,Festa de Folia,1997,101,MPB,279
+1003,Meu Coração,1997,101,MPB,189
+1004,Meu Maré,1965,102,MPB,275
+1005,Maré de Lua,1980,100,MPB,211
+1006,Saudade de Saudade,1969,101,MPB,182
+1007,Meu Rio,2003,103,MPB,204
+1008,Maré Clara,2010,102,MPB,252
+1009,Tempestade de Folia,1972,101,MPB,207
+1010,Saudade Branca,2002,101,MPB,151
+1011,Saudade Distante,1986,100,MPB,281
+1012,Meu Sol,1973,103,MPB,212
+1013,Aurora Infinita,1971,103,MPB,240
+1014,Verão Selvagem,2008,100,MPB,165
+1015,Janela Branca,1964,105,Bossa Nova,287
+1016,Verão de Cidade,1965,104,Bossa Nova,263
+1017,Meu Farol,1958,104,Bossa Nova,210
+1018,Horizonte de Horizonte,1959,105,Bossa Nova,247
+1019,Rio de Maré,1967,107,Bossa Nova,292
+1020,Jardim Infinita,1959,104,Bossa Nova,230
+1021,Meu Segredo,1963,104,Bossa Nova,280
+1022,Meu Saudade,1965,107,Bossa Nova,180
+1023,Folia Escura,1960,107,Bossa Nova,299
+1024,Fronteira Secreta,1968,105,Bossa Nova,217
+1025,Jardim de Farol,1968,104,Bossa Nova,152
+1026,Rio de Chuva,1960,105,Bossa Nova,244
+1027,Meu Domingo,1967,104,Bossa Nova,291
+1028,Coração Quente,1961,105,Bossa Nova,219
+1029,Coração Rápida,1966,107,Bossa Nova,214
+1030,Saudade de Farol,1960,108,Jazz,235
+1031,Meu Cidade,2011,111,Jazz,293
+1032,Noite Quente,1959,110,Jazz,299
+1033,Verão de Chuva,2001,108,Jazz,241
+1034,Meu Lua,2007,109,Jazz,210
+1035,Aurora de Aurora,1958,109,Jazz,235
+1036,Meu Ladeira,1986,110,Jazz,190
+1037,Janela de Ladeira,1983,109,Jazz,267
+1038,Lua Louca,1983,108,Jazz,199
+1039,Rio de Ladeira,1999,111,Jazz,287
+1040,Sonho Azul,1988,108,Jazz,177
+1041,Lua de Festa,2010,108,Jazz,248
+1042,Meu Mar,2010,108,Jazz,283
+1043,Meu Festa,1980,110,Jazz,260
+1044,Segredo de Coração,1996,111,Jazz,225
+1045,Sol de Verão,2018,113,Rock,295
+1046,Domingo de Poeira,1993,113,Rock,260
+1047,Memória de Farol,2003,115,Rock,204
+1048,Meu Aurora,1985,112,Rock,222
+1049,Segredo Rápida,2018,114,Rock,207
+1050,Aurora Silenciosa,2005,112,Rock,266
+1051,Sol de Bairro,2006,115,Rock,212
+1052,Chuva Azul,2002,113,Rock,195
+1053,Aurora Secreta,1982,115,Rock,184
+1054,Ladeira Infinita,2015,114,Rock,283
+1055,Meu Sonho,1980,113,Rock,188
+1056,Vento Doce,1979,115,Rock,254
+1057,Sonho Clara,2001,115,Rock,299
+1058,Meu Caminho,1999,115,Rock,151
+1059,Caminho de Janela,2009,113,Rock,274
+1060,Verão de Horizonte,2011,119,Pop,192
+1061,Meu Memória,1991,119,Pop,294
+1062,Jardim Azul,2019,117,Pop,162
+1063,Sonho de Sol,2011,119,Pop,221
+1064,Rio de Poeira,1991,116,Pop,239
+1065,Vento Eterna,2005,117,Pop,155
+1066,Meu Horizonte,1997,117,Pop,269
+1067,Caminho de Poeira,1996,116,Pop,229
+1068,Fronteira Doce,2005,116,Pop,227
+1069,Meu Verão,2013,116,Pop,279
+1070,Noite de Ladeira,1996,119,Pop,242
+1071,Farol Última,2023,118,Pop,287
+1072,Meu Poeira,2007,118,Pop,212
+1073,Poeira Eterna,2019,119,Pop,236
+1074,Ladeira de Sonho,2003,118,Pop,216
+1075,Folia de Memória,2020,120,Sertanejo,282
+1076,Vento de Festa,2020,121,Sertanejo,271
+1077,Farol Infinita,2003,121,Sertanejo,253
+1078,Coração de Jardim,2015,122,Sertanejo,258
+1079,Sonho de Lua,2002,122,Sertanejo,214
+1080,Vento Quente,2019,121,Sertanejo,199
+1081,Meu Fronteira,2023,122,Sertanejo,175
+1082,Poeira Silenciosa,2004,120,Sertanejo,286
+1083,Mar de Mar,1993,123,Sertanejo,176
+1084,Fronteira de Coração,2013,122,Sertanejo,197
+1085,Mar Antiga,2010,123,Sertanejo,168
+1086,Vento de Estrada,2023,121,Sertanejo,283
+1087,Festa Quente,2001,120,Sertanejo,190
+1088,Vento Dourada,2011,123,Sertanejo,270
+1089,Vento de Coração,2014,120,Sertanejo,209
+1090,Jardim Silenciosa,2011,125,Forró,218
+1091,Saudade de Mar,2008,126,Forró,262
+1092,Bairro de Coração,1987,127,Forró,262
+1093,Sonho Rápida,2013,124,Forró,218
+1094,Caminho de Caminho,2003,127,Forró,221
+1095,Verão de Farol,1975,127,Forró,239
+1096,Verão Branca,1991,127,Forró,276
+1097,Coração Doce,1999,124,Forró,230
+1098,Meu Janela,2022,124,Forró,288
+1099,Mar de Sol,2009,127,Forró,263
+1100,Caminho Distante,1988,127,Forró,274
+1101,Estrada Azul,2015,125,Forró,229
+1102,Domingo Azul,2023,124,Forró,268
+1103,Horizonte de Maré,2002,126,Forró,256
+1104,Meu Tempestade,1979,127,Forró,198
+1105,Maré Rápida,2002,130,Funk,256
+1106,Tempestade de Domingo,2010,131,Funk,266
+1107,Maré Branca,2018,131,Funk,209
+1108,Mar de Sonho,2022,131,Funk,248
+1109,Meu Chuva,2018,130,Funk,175
+1110,Estrada de Segredo,2000,129,Funk,254
+1111,Saudade de Horizonte,2010,131,Funk,170
+1112,Farol de Bairro,2017,128,Funk,167
+1113,Tempestade de Cidade,2000,128,Funk,233
+1114,Coração de Lua,2004,129,Funk,285
+1115,Verão Escura,2005,128,Funk,247
+1116,Memória Nova,2007,131,Funk,215
+1117,Jardim de Noite,2009,129,Funk,168
+1118,Bairro Antiga,2012,131,Funk,177
+1119,Fronteira de Lua,2022,130,Funk,155
+1120,Maré de Memória,2013,133,Hip Hop,240
+1121,Meu Jardim,2003,132,Hip Hop,160
+1122,Segredo de Segredo,2005,134,Hip Hop,273
+1123,Aurora Louca,2024,132,Hip Hop,186
+1124,Lua de Saudade,1995,134,Hip Hop,287
+1125,Janela de Poeira,2001,133,Hip Hop,270
+1126,Coração Selvagem,2014,135,Hip Hop,179
+1127,Folia de Domingo,2024,134,Hip Hop,288
+1128,Festa de Festa,2001,135,Hip Hop,254
+1129,Bairro de Lua,2023,133,Hip Hop,242
+1130,Domingo de Folia,1998,135,Hip Hop,220
+1131,Sol Quente,2008,132,Hip Hop,162
+1132,Sol Eterna,2008,133,Hip Hop,234
+1133,Caminho Perdida,2012,133,Hip Hop,183
+1134,Meu Estrada,1996,133,Hip Hop,153
+1135,Lua Nova,2008,136,Eletrônica,182
+1136,Festa Selvagem,2015,139,Eletrônica,242
+1137,Segredo Escura,2019,136,Eletrônica,283
+1138,Farol de Noite,2012,139,Eletrônica,177
+1139,Saudade de Folia,2019,137,Eletrônica,166
+1140,Janela de Memória,2014,139,Eletrônica,175
+1141,Festa Silenciosa,2013,138,Eletrônica,266
+1142,Festa de Estrada,2010,138,Eletrônica,245
+1143,Chuva Infinita,2002,139,Eletrônica,174
+1144,Festa Livre,2018,138,Eletrônica,181
+1145,Ladeira de Jardim,2023,136,Eletrônica,223
+1146,Sol Perdida,2011,138,Eletrônica,179
+1147,Fronteira de Vento,2017,136,Eletrônica,218
+1148,Rio de Bairro,2010,138,Eletrônica,151
+1149,Cidade Perdida,2004,136,Eletrônica,173
+1150,Sol de Janela,1993,141,Samba,244
+1151,Coração Branca,1956,141,Samba,190
+1152,Mar de Jardim,2006,143,Samba,274
+1153,Horizonte de Segredo,1955,141,Samba,251
+1154,Memória Distante,1967,142,Samba,224
+1155,Noite de Horizonte,1972,141,Samba,247
+1156,Mar Selvagem,1990,143,Samba,296
+1157,Janela Selvagem,1991,141,Samba,267
+1158,Poeira Livre,1981,143,Samba,300
+1159,Saudade de Janela,1993,141,Samba,235
+1160,Caminho Dourada,2017,141,Samba,239
+1161,Caminho de Farol,2007,142,Samba,230
+1162,Saudade Louca,1997,142,Samba,169
+1163,Memória de Memória,2009,140,Samba,265
+1164,Horizonte Secreta,1993,140,Samba,279
+1165,Mar de Vento,2013,145,Pagode,243
+1166,Janela de Verão,2023,144,Pagode,235
+1167,Estrada de Domingo,2003,146,Pagode,188
+1168,Fronteira de Jardim,2004,147,Pagode,183
+1169,Segredo Livre,1998,146,Pagode,274
+1170,Chuva de Chuva,1991,144,Pagode,236
+1171,Folia Rápida,1995,145,Pagode,192
+1172,Vento de Domingo,2015,145,Pagode,244
+1173,Tempestade de Tempestade,2009,147,Pagode,191
+1174,Aurora de Memória,1988,147,Pagode,245
+1175,Domingo Quente,2003,144,Pagode,191
+1176,Folia de Segredo,1990,145,Pagode,265
+1177,Folia Livre,2010,146,Pagode,210
+1178,Lua de Vento,1991,146,Pagode,187
+1179,Coração de Maré,1993,147,Pagode,264
